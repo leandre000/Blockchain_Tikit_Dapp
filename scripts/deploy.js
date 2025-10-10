@@ -4,7 +4,7 @@ async function main() {
   const [deployer] = await ethers.getSigners();
   console.log("Deploying contracts with the account:", deployer.address);
 
-  // Deploy TicketNFT
+  // Deploy TicketNFT techstack
   const ticketPrice = ethers.utils.parseEther("0.01"); // 0.01 ETH per ticket
   const maxTickets = 1000; // Maximum number of tickets
 

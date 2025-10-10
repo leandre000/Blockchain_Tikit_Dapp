@@ -20,7 +20,7 @@ contract TicketNFT is ERC721, ERC721URIStorage, Ownable {
     event TicketPriceChanged(uint256 newPrice);
 
     constructor(
-        string memory name,
+        string memory name,  
         string memory symbol,
         uint256 _ticketPrice,
         uint256 _maxTickets
